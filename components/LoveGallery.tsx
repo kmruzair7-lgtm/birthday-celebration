@@ -37,16 +37,16 @@ const images = [
 ];
 
 const captions = [
-  "Cutie 🥹",
-  "Baddie 😎",
-  "Pretty ✨",
-  "My Love 🤍",
-  "Sunshine ☀️",
-  "Angel 🪽",
-  "Beautiful 🌸",
-  "Dream Girl 💫",
-  "Queen 👑",
-  "Always You 🫶",
+  "My Precious One🌸",
+  "My Dearest Soul 🍂",
+  "Little Sunshine ☀️ ",
+  "My Sweetest Blessing 🎀",
+  "Someone To Cherish 🌙",
+  "My Gentle Star 💫 ",
+  "My Little Princess 👸 ",
+  "Forever Dear To Me ",
+  "A Heart To Treasure ",
+  "A Part Of Me "
 ];
 
 const positions = [
